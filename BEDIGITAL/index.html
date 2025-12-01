@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be Digital – Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function toggleMenu(){
+      const nav = document.getElementById("nav");
+      nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+    }
+  </script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-row">
+    <a class="logo" href="index.html">Be Digital</a>
+    
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="why.html">Why Us</a>
+      <a href="process.html">Process</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <h1>Your Partner in <span style="color:#d4e157;">Digital Success</span></h1>
+    <p>Affordable website setup from just £499.</p>
+    <a href="services.html" class="btn btn-primary">View Services</a>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Website Management</h3>
+        <p>Keep your website updated with hassle-free maintenance.</p>
+        <a class="btn btn-secondary" href="services.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>Boost Up</h3>
+        <p>Improve an existing website with better design & structure.</p>
+        <a class="btn btn-secondary" href="services.html">Read More</a>
+      </div>
+
+      <div class="card">
+        <h3>Website Design</h3>
+        <p>Full modern website setup tailored to your business.</p>
+        <a class="btn btn-secondary" href="services.html">Read More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2035 Be Digital – Student project website.
+</footer>
+
+</body>
+</html>
